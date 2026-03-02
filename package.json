@@ -1,0 +1,15 @@
+{
+  "name": "worldmonitor-relay",
+  "version": "1.0.0",
+  "description": "WorldMonitor AIS/RSS relay server",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
